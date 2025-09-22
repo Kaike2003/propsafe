@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "emitDeclarationOnly": false,
+    "declaration": true,
+    "target": "es6",
+    "experimentalDecorators": true,
+    "lib": ["ES6", "ESNext", "DOM", "DOM.Iterable", "ScriptHost"],
+    "strict": true,
+    "noImplicitAny": false,
+    "esModuleInterop": true,
+    "rootDir": "src",
+    "outDir": "dist",
+    "skipLibCheck": true,
+    "module": "CommonJS",
+    "moduleResolution": "node"
+  },
+  "include": ["src/**/*", "cli/**/*"],
+  "exclude": ["node_modules", "dist", "**/*.test.*"]
+}

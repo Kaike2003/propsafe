@@ -1,0 +1,23 @@
+{
+  "name": "propsafe-v1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "ts-types": "tsc",
+    "build": "rimraf lib && pnpm ts-types && node ./esbuild.js",
+    "dev": "tsx watch ./src/main.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.15.0",
+  "dependencies": {
+    "esbuild": "^0.25.10",
+    "i18next": "^25.5.2",
+    "reflect-metadata": "^0.2.2",
+    "rimraf": "^6.0.1",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}
